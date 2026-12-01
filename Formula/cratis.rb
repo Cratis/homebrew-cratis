@@ -1,26 +1,26 @@
 class Cratis < Formula
   desc "CLI for inspecting and diagnosing Chronicle event-sourcing stores"
   homepage "https://github.com/Cratis/cli"
-  version "3.165.22"
+  version "3.165.23"
 
   on_macos do
     on_arm do
-      url "https://github.com/Cratis/cli/releases/download/v3.165.22/cratis-3.165.22-osx-arm64.tar.gz"
-      sha256 "804d62c2bb80747550d61ca9d20626e53d25486bb83b847bf18d6a72d148cb18"
+      url "https://github.com/Cratis/cli/releases/download/v3.165.23/cratis-3.165.23-osx-arm64.tar.gz"
+      sha256 "151ecc2416b985b0aaaf83e309637f37014385808cf73aab624eaa756aa23aa6"
     end
     on_intel do
-      url "https://github.com/Cratis/cli/releases/download/v3.165.22/cratis-3.165.22-osx-x64.tar.gz"
-      sha256 "f42b9044b5f4d0a55a4e29216949dc56bf6afe9bd2056ea37be7fb2b00081dd3"
+      url "https://github.com/Cratis/cli/releases/download/v3.165.23/cratis-3.165.23-osx-x64.tar.gz"
+      sha256 "88834b2c4b4a23d510b11c888dd4129bd171aefe814ae36e607b98fdfc5715d6"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/Cratis/cli/releases/download/v3.165.22/cratis-3.165.22-linux-arm64.tar.gz"
-      sha256 "642ecf0f721f9199a905124901e94c6ad8926ca2abe5394e7da60ee7fe550a19"
+      url "https://github.com/Cratis/cli/releases/download/v3.165.23/cratis-3.165.23-linux-arm64.tar.gz"
+      sha256 "6355513f6b0a566ef0a69bc08c85df2c8546abf96167cff85b5aa785db61f9a3"
     end
     on_intel do
-      url "https://github.com/Cratis/cli/releases/download/v3.165.22/cratis-3.165.22-linux-x64.tar.gz"
-      sha256 "54018db7269cddca367b1aae01299426e443974fe9397fb6c0321c4f802329a2"
+      url "https://github.com/Cratis/cli/releases/download/v3.165.23/cratis-3.165.23-linux-x64.tar.gz"
+      sha256 "f9125a0e1a233ae2578b0bcc0ebd32363e7fdc81da0106f7f711a6b3e93c9a5e"
     end
   end
 
