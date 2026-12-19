@@ -1,3 +1,5 @@
+First, read the shared rules at `.cratis/ai/rules/general.md` from the repository root.
+
 # homebrew-cratis — project context
 
 The Homebrew tap for Cratis CLI distribution (`brew install cratis/tap/...`).
