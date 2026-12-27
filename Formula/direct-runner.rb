@@ -1,26 +1,26 @@
 class DirectRunner < Formula
   desc "Runs Cratis Direct's agents on your own machine"
   homepage "https://github.com/Cratis/DirectPublic"
-  version "3.280.2"
+  version "3.280.3"
 
   on_macos do
     on_arm do
-      url "https://github.com/Cratis/DirectPublic/releases/download/v3.280.2/direct-runner-3.280.2-osx-arm64.tar.gz"
-      sha256 "28b8f71b43757857a481edb9fac88a6af6fda95609e2bf8bfe81d7ef775b5662"
+      url "https://github.com/Cratis/DirectPublic/releases/download/v3.280.3/direct-runner-3.280.3-osx-arm64.tar.gz"
+      sha256 "6c0b37da4bb53d8906257bb24986ab654d7b75a0bc06d0f956d501e7e0371f1e"
     end
     on_intel do
-      url "https://github.com/Cratis/DirectPublic/releases/download/v3.280.2/direct-runner-3.280.2-osx-x64.tar.gz"
-      sha256 "d4b1845a9568334634e966aa6ee2d0903e75478d157854b32f5e4e6d29206707"
+      url "https://github.com/Cratis/DirectPublic/releases/download/v3.280.3/direct-runner-3.280.3-osx-x64.tar.gz"
+      sha256 "9137eac956d4d41091727476c1fd70e1446a5978ed6f82e38b7e416f204045e4"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/Cratis/DirectPublic/releases/download/v3.280.2/direct-runner-3.280.2-linux-arm64.tar.gz"
-      sha256 "03f60d4bb2b9e96946e306b31c92cea937a53c1885420b085d7c06c2ae5e4b6c"
+      url "https://github.com/Cratis/DirectPublic/releases/download/v3.280.3/direct-runner-3.280.3-linux-arm64.tar.gz"
+      sha256 "1c95898c9c09fe75b40259c0c7dd17414161a8923d3959d77c14831a504c16a6"
     end
     on_intel do
-      url "https://github.com/Cratis/DirectPublic/releases/download/v3.280.2/direct-runner-3.280.2-linux-x64.tar.gz"
-      sha256 "4bbd9483d4c05504fc6dcd42f25c7036e50b8512f0df9d5391527be833c9cb5c"
+      url "https://github.com/Cratis/DirectPublic/releases/download/v3.280.3/direct-runner-3.280.3-linux-x64.tar.gz"
+      sha256 "1759c47fb536a46ac64a8a5b727cd0658e58080e369b830bd0e56a978645f87f"
     end
   end
 
